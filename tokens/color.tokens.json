@@ -1,0 +1,1622 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "会员空间平台 brand colour tokens (S6-BRAND-002 revision).",
+  "color": {
+    "brand": {
+      "primary": {
+        "$type": "color",
+        "$value": "#12539E",
+        "$description": "主色。标志、主按钮、选中态、正文链接下划线",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              18,
+              83,
+              158
+            ],
+            "cssRgb": "rgb(18, 83, 158)",
+            "contrastOnWhite": 7.61,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "primary-strong": {
+        "$type": "color",
+        "$value": "#0B3B78",
+        "$description": "主色按下/悬停态，深色强调",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              11,
+              59,
+              120
+            ],
+            "cssRgb": "rgb(11, 59, 120)",
+            "contrastOnWhite": 10.98,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "primary-soft": {
+        "$type": "color",
+        "$value": "#E8F0FA",
+        "$description": "选中行与标签的浅底、信息徽标背景",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              232,
+              240,
+              250
+            ],
+            "cssRgb": "rgb(232, 240, 250)",
+            "contrastOnWhite": 1.14,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#0F7B6C",
+        "$description": "辅助色。次级按钮、完成指标、次要用色",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              15,
+              123,
+              108
+            ],
+            "cssRgb": "rgb(15, 123, 108)",
+            "contrastOnWhite": 5.15,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "secondary-soft": {
+        "$type": "color",
+        "$value": "#E9F5F2",
+        "$description": "辅助色的浅底（徽标底色，上面放辅助色文字仍达 AA 正文）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              233,
+              245,
+              242
+            ],
+            "cssRgb": "rgb(233, 245, 242)",
+            "contrastOnWhite": 1.11,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#B34A15",
+        "$description": "强调色。仅用于「新」标记与活动，不做大色块底",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              179,
+              74,
+              21
+            ],
+            "cssRgb": "rgb(179, 74, 21)",
+            "contrastOnWhite": 5.37,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "accent-soft": {
+        "$type": "color",
+        "$value": "#FBEADF",
+        "$description": "强调色的浅底（「新」标记底色）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              251,
+              234,
+              223
+            ],
+            "cssRgb": "rgb(251, 234, 223)",
+            "contrastOnWhite": 1.17,
+            "family": "brand",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "neutral": {
+      "0": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "最高层表面（卡片、弹窗正文）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "cssRgb": "rgb(255, 255, 255)",
+            "contrastOnWhite": 1.0,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "50": {
+        "$type": "color",
+        "$value": "#F7F9FB",
+        "$description": "页面底色、区块浅底",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              247,
+              249,
+              251
+            ],
+            "cssRgb": "rgb(247, 249, 251)",
+            "contrastOnWhite": 1.05,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#EEF1F5",
+        "$description": "表头、分隔区块底色",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              238,
+              241,
+              245
+            ],
+            "cssRgb": "rgb(238, 241, 245)",
+            "contrastOnWhite": 1.13,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#DCE2E9",
+        "$description": "分隔线、表格边线",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              220,
+              226,
+              233
+            ],
+            "cssRgb": "rgb(220, 226, 233)",
+            "contrastOnWhite": 1.3,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#C2CBD5",
+        "$description": "输入框默认边框",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              194,
+              203,
+              213
+            ],
+            "cssRgb": "rgb(194, 203, 213)",
+            "contrastOnWhite": 1.64,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#9AA5B1",
+        "$description": "禁用态图标与文字",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              154,
+              165,
+              177
+            ],
+            "cssRgb": "rgb(154, 165, 177)",
+            "contrastOnWhite": 2.5,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#74808D",
+        "$description": "三级文字、图注",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              116,
+              128,
+              141
+            ],
+            "cssRgb": "rgb(116, 128, 141)",
+            "contrastOnWhite": 4.02,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#55616E",
+        "$description": "二级文字",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              85,
+              97,
+              110
+            ],
+            "cssRgb": "rgb(85, 97, 110)",
+            "contrastOnWhite": 6.32,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#3C4753",
+        "$description": "深色底上的次级区块与描边（不作正文色，正文用 text.inverse-*）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              60,
+              71,
+              83
+            ],
+            "cssRgb": "rgb(60, 71, 83)",
+            "contrastOnWhite": 9.46,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#262F3A",
+        "$description": "深色表面（侧边栏）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              38,
+              47,
+              58
+            ],
+            "cssRgb": "rgb(38, 47, 58)",
+            "contrastOnWhite": 13.54,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#131A22",
+        "$description": "一级文字、深色画布",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              19,
+              26,
+              34
+            ],
+            "cssRgb": "rgb(19, 26, 34)",
+            "contrastOnWhite": 17.52,
+            "family": "neutral",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#131A22",
+        "$description": "正文与标题默认色，仅用于浅色表面",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              19,
+              26,
+              34
+            ],
+            "cssRgb": "rgb(19, 26, 34)",
+            "contrastOnWhite": 17.52,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#55616E",
+        "$description": "补充说明、表格次要信息",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              85,
+              97,
+              110
+            ],
+            "cssRgb": "rgb(85, 97, 110)",
+            "contrastOnWhite": 6.32,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#6B7684",
+        "$description": "图注与时间戳，仅在 canvas 上使用（浅底上降为仅大字）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              107,
+              118,
+              132
+            ],
+            "cssRgb": "rgb(107, 118, 132)",
+            "contrastOnWhite": 4.61,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#9AA5B1",
+        "$description": "禁用文字，禁止用作正文",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              154,
+              165,
+              177
+            ],
+            "cssRgb": "rgb(154, 165, 177)",
+            "contrastOnWhite": 2.5,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse-primary": {
+        "$type": "color",
+        "$value": "#F7F9FB",
+        "$description": "深色表面上的正文",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              247,
+              249,
+              251
+            ],
+            "cssRgb": "rgb(247, 249, 251)",
+            "contrastOnWhite": 1.05,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse-secondary": {
+        "$type": "color",
+        "$value": "#C2CBD5",
+        "$description": "深色表面上的补充说明",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              194,
+              203,
+              213
+            ],
+            "cssRgb": "rgb(194, 203, 213)",
+            "contrastOnWhite": 1.64,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "link": {
+        "$type": "color",
+        "$value": "#0B4C93",
+        "$description": "正文内链接",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              11,
+              76,
+              147
+            ],
+            "cssRgb": "rgb(11, 76, 147)",
+            "contrastOnWhite": 8.5,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "link-visited": {
+        "$type": "color",
+        "$value": "#5B3A8E",
+        "$description": "已访问链接",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              91,
+              58,
+              142
+            ],
+            "cssRgb": "rgb(91, 58, 142)",
+            "contrastOnWhite": 8.6,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "on-brand": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "brand.primary 底上的文字",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "cssRgb": "rgb(255, 255, 255)",
+            "contrastOnWhite": 1.0,
+            "family": "text",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "functional": {
+      "success": {
+        "$type": "color",
+        "$value": "#157347",
+        "$description": "成功状态文字与图标",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              21,
+              115,
+              71
+            ],
+            "cssRgb": "rgb(21, 115, 71)",
+            "contrastOnWhite": 5.87,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "success-soft": {
+        "$type": "color",
+        "$value": "#E7F4EC",
+        "$description": "成功徽标与提示条背景",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              231,
+              244,
+              236
+            ],
+            "cssRgb": "rgb(231, 244, 236)",
+            "contrastOnWhite": 1.13,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#8A5300",
+        "$description": "警告状态文字与图标",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              138,
+              83,
+              0
+            ],
+            "cssRgb": "rgb(138, 83, 0)",
+            "contrastOnWhite": 6.32,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "warning-soft": {
+        "$type": "color",
+        "$value": "#FDF1DC",
+        "$description": "警告徽标与提示条背景",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              253,
+              241,
+              220
+            ],
+            "cssRgb": "rgb(253, 241, 220)",
+            "contrastOnWhite": 1.11,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#B3261E",
+        "$description": "错误状态文字、图标与边框",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              179,
+              38,
+              30
+            ],
+            "cssRgb": "rgb(179, 38, 30)",
+            "contrastOnWhite": 6.53,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "error-soft": {
+        "$type": "color",
+        "$value": "#FBE9E7",
+        "$description": "错误徽标与提示条背景",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              251,
+              233,
+              231
+            ],
+            "cssRgb": "rgb(251, 233, 231)",
+            "contrastOnWhite": 1.17,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": "#12539E",
+        "$description": "信息状态文字与图标（与主色同值）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              18,
+              83,
+              158
+            ],
+            "cssRgb": "rgb(18, 83, 158)",
+            "contrastOnWhite": 7.61,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "info-soft": {
+        "$type": "color",
+        "$value": "#E8F0FA",
+        "$description": "信息徽标与提示条背景",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              232,
+              240,
+              250
+            ],
+            "cssRgb": "rgb(232, 240, 250)",
+            "contrastOnWhite": 1.14,
+            "family": "functional",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "页面默认底色",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "cssRgb": "rgb(255, 255, 255)",
+            "contrastOnWhite": 1.0,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "#F7F9FB",
+        "$description": "区块底色、卡片内分区",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              247,
+              249,
+              251
+            ],
+            "cssRgb": "rgb(247, 249, 251)",
+            "contrastOnWhite": 1.05,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#EEF1F5",
+        "$description": "表头、禁用区域",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              238,
+              241,
+              245
+            ],
+            "cssRgb": "rgb(238, 241, 245)",
+            "contrastOnWhite": 1.13,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#12539E",
+        "$description": "品牌区块底色（CTA 横幅、登录页右栏）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              18,
+              83,
+              158
+            ],
+            "cssRgb": "rgb(18, 83, 158)",
+            "contrastOnWhite": 7.61,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "brand-soft": {
+        "$type": "color",
+        "$value": "#E8F0FA",
+        "$description": "品牌区块浅底",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              232,
+              240,
+              250
+            ],
+            "cssRgb": "rgb(232, 240, 250)",
+            "contrastOnWhite": 1.14,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "#131A22",
+        "$description": "深色底（侧边栏、驾驶舱页头）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              19,
+              26,
+              34
+            ],
+            "cssRgb": "rgb(19, 26, 34)",
+            "contrastOnWhite": 17.52,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse-raised": {
+        "$type": "color",
+        "$value": "#1E2732",
+        "$description": "深色底上的卡片",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              30,
+              39,
+              50
+            ],
+            "cssRgb": "rgb(30, 39, 50)",
+            "contrastOnWhite": 15.09,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "#131A22",
+        "$description": "弹窗后的遮罩层（60% 不透明）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              19,
+              26,
+              34
+            ],
+            "cssRgb": "rgb(19, 26, 34)",
+            "contrastOnWhite": 17.52,
+            "family": "surface",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "#DCE2E9",
+        "$description": "表格与卡片内部分隔线",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              220,
+              226,
+              233
+            ],
+            "cssRgb": "rgb(220, 226, 233)",
+            "contrastOnWhite": 1.3,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "default": {
+        "$type": "color",
+        "$value": "#C2CBD5",
+        "$description": "输入框默认边框",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              194,
+              203,
+              213
+            ],
+            "cssRgb": "rgb(194, 203, 213)",
+            "contrastOnWhite": 1.64,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#74808D",
+        "$description": "强调边框、图形边界（满足 3:1）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              116,
+              128,
+              141
+            ],
+            "cssRgb": "rgb(116, 128, 141)",
+            "contrastOnWhite": 4.02,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#12539E",
+        "$description": "输入框选中边框",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              18,
+              83,
+              158
+            ],
+            "cssRgb": "rgb(18, 83, 158)",
+            "contrastOnWhite": 7.61,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#B3261E",
+        "$description": "错误输入框边框",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              179,
+              38,
+              30
+            ],
+            "cssRgb": "rgb(179, 38, 30)",
+            "contrastOnWhite": 6.53,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "#0F5FC0",
+        "$description": "键盘焦点环（2px 外描边）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              15,
+              95,
+              192
+            ],
+            "cssRgb": "rgb(15, 95, 192)",
+            "contrastOnWhite": 6.14,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "#2C3744",
+        "$description": "深色表面上的分隔线",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              44,
+              55,
+              68
+            ],
+            "cssRgb": "rgb(44, 55, 68)",
+            "contrastOnWhite": 12.08,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "inverse-strong": {
+        "$type": "color",
+        "$value": "#55616E",
+        "$description": "深色表面上的输入边框（满足 3:1）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              85,
+              97,
+              110
+            ],
+            "cssRgb": "rgb(85, 97, 110)",
+            "contrastOnWhite": 6.32,
+            "family": "border",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    },
+    "chart": {
+      "categorical-1": {
+        "$type": "color",
+        "$value": "#12539E",
+        "$description": "系列 1（默认系列）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              18,
+              83,
+              158
+            ],
+            "cssRgb": "rgb(18, 83, 158)",
+            "contrastOnWhite": 7.61,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-2": {
+        "$type": "color",
+        "$value": "#E0A020",
+        "$description": "系列 2",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              224,
+              160,
+              32
+            ],
+            "cssRgb": "rgb(224, 160, 32)",
+            "contrastOnWhite": 2.27,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-3": {
+        "$type": "color",
+        "$value": "#0F7B6C",
+        "$description": "系列 3",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              15,
+              123,
+              108
+            ],
+            "cssRgb": "rgb(15, 123, 108)",
+            "contrastOnWhite": 5.15,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-4": {
+        "$type": "color",
+        "$value": "#56A8D6",
+        "$description": "系列 4",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              86,
+              168,
+              214
+            ],
+            "cssRgb": "rgb(86, 168, 214)",
+            "contrastOnWhite": 2.63,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-5": {
+        "$type": "color",
+        "$value": "#7BBFA0",
+        "$description": "系列 5",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              123,
+              191,
+              160
+            ],
+            "cssRgb": "rgb(123, 191, 160)",
+            "contrastOnWhite": 2.14,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-6": {
+        "$type": "color",
+        "$value": "#C7561B",
+        "$description": "系列 6",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              199,
+              86,
+              27
+            ],
+            "cssRgb": "rgb(199, 86, 27)",
+            "contrastOnWhite": 4.39,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-7": {
+        "$type": "color",
+        "$value": "#4B6CC1",
+        "$description": "系列 7",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              75,
+              108,
+              193
+            ],
+            "cssRgb": "rgb(75, 108, 193)",
+            "contrastOnWhite": 4.98,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-8": {
+        "$type": "color",
+        "$value": "#8A7550",
+        "$description": "系列 8",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              138,
+              117,
+              80
+            ],
+            "cssRgb": "rgb(138, 117, 80)",
+            "contrastOnWhite": 4.42,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-9": {
+        "$type": "color",
+        "$value": "#4E5967",
+        "$description": "系列 9（起需直接标注）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              78,
+              89,
+              103
+            ],
+            "cssRgb": "rgb(78, 89, 103)",
+            "contrastOnWhite": 7.12,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-10": {
+        "$type": "color",
+        "$value": "#D98BC0",
+        "$description": "系列 10",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              217,
+              139,
+              192
+            ],
+            "cssRgb": "rgb(217, 139, 192)",
+            "contrastOnWhite": 2.49,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-11": {
+        "$type": "color",
+        "$value": "#6E7A2E",
+        "$description": "系列 11",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              110,
+              122,
+              46
+            ],
+            "cssRgb": "rgb(110, 122, 46)",
+            "contrastOnWhite": 4.68,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-12": {
+        "$type": "color",
+        "$value": "#A93D77",
+        "$description": "系列 12",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              169,
+              61,
+              119
+            ],
+            "cssRgb": "rgb(169, 61, 119)",
+            "contrastOnWhite": 5.79,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-1-dark": {
+        "$type": "color",
+        "$value": "#4D8BD8",
+        "$description": "深色底上的系列 1",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              77,
+              139,
+              216
+            ],
+            "cssRgb": "rgb(77, 139, 216)",
+            "contrastOnWhite": 3.49,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-2-dark": {
+        "$type": "color",
+        "$value": "#F0B84A",
+        "$description": "深色底上的系列 2",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              240,
+              184,
+              74
+            ],
+            "cssRgb": "rgb(240, 184, 74)",
+            "contrastOnWhite": 1.8,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-3-dark": {
+        "$type": "color",
+        "$value": "#3FAE97",
+        "$description": "深色底上的系列 3",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              63,
+              174,
+              151
+            ],
+            "cssRgb": "rgb(63, 174, 151)",
+            "contrastOnWhite": 2.72,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-4-dark": {
+        "$type": "color",
+        "$value": "#A5DCF5",
+        "$description": "深色底上的系列 4",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              165,
+              220,
+              245
+            ],
+            "cssRgb": "rgb(165, 220, 245)",
+            "contrastOnWhite": 1.48,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-5-dark": {
+        "$type": "color",
+        "$value": "#9FD3B9",
+        "$description": "深色底上的系列 5",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              159,
+              211,
+              185
+            ],
+            "cssRgb": "rgb(159, 211, 185)",
+            "contrastOnWhite": 1.68,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-6-dark": {
+        "$type": "color",
+        "$value": "#E5824E",
+        "$description": "深色底上的系列 6",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              229,
+              130,
+              78
+            ],
+            "cssRgb": "rgb(229, 130, 78)",
+            "contrastOnWhite": 2.75,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-7-dark": {
+        "$type": "color",
+        "$value": "#7E9BE0",
+        "$description": "深色底上的系列 7",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              126,
+              155,
+              224
+            ],
+            "cssRgb": "rgb(126, 155, 224)",
+            "contrastOnWhite": 2.74,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-8-dark": {
+        "$type": "color",
+        "$value": "#B09672",
+        "$description": "深色底上的系列 8",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              176,
+              150,
+              114
+            ],
+            "cssRgb": "rgb(176, 150, 114)",
+            "contrastOnWhite": 2.81,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-9-dark": {
+        "$type": "color",
+        "$value": "#8B98A6",
+        "$description": "深色底上的系列 9（起需直接标注）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              139,
+              152,
+              166
+            ],
+            "cssRgb": "rgb(139, 152, 166)",
+            "contrastOnWhite": 2.94,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-10-dark": {
+        "$type": "color",
+        "$value": "#E8A8D2",
+        "$description": "深色底上的系列 10",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              232,
+              168,
+              210
+            ],
+            "cssRgb": "rgb(232, 168, 210)",
+            "contrastOnWhite": 1.91,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-11-dark": {
+        "$type": "color",
+        "$value": "#9BB05A",
+        "$description": "深色底上的系列 11",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              155,
+              176,
+              90
+            ],
+            "cssRgb": "rgb(155, 176, 90)",
+            "contrastOnWhite": 2.39,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "categorical-12-dark": {
+        "$type": "color",
+        "$value": "#D0719F",
+        "$description": "深色底上的系列 12",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              208,
+              113,
+              159
+            ],
+            "cssRgb": "rgb(208, 113, 159)",
+            "contrastOnWhite": 3.2,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-1": {
+        "$type": "color",
+        "$value": "#EAF1F9",
+        "$description": "连续色阶 1（最浅）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              234,
+              241,
+              249
+            ],
+            "cssRgb": "rgb(234, 241, 249)",
+            "contrastOnWhite": 1.13,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-2": {
+        "$type": "color",
+        "$value": "#CFE0F1",
+        "$description": "连续色阶 2",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              207,
+              224,
+              241
+            ],
+            "cssRgb": "rgb(207, 224, 241)",
+            "contrastOnWhite": 1.34,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-3": {
+        "$type": "color",
+        "$value": "#A9C7E4",
+        "$description": "连续色阶 3",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              169,
+              199,
+              228
+            ],
+            "cssRgb": "rgb(169, 199, 228)",
+            "contrastOnWhite": 1.75,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-4": {
+        "$type": "color",
+        "$value": "#7FA8D3",
+        "$description": "连续色阶 4",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              127,
+              168,
+              211
+            ],
+            "cssRgb": "rgb(127, 168, 211)",
+            "contrastOnWhite": 2.48,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-5": {
+        "$type": "color",
+        "$value": "#4F81BE",
+        "$description": "连续色阶 5",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              79,
+              129,
+              190
+            ],
+            "cssRgb": "rgb(79, 129, 190)",
+            "contrastOnWhite": 4.02,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-6": {
+        "$type": "color",
+        "$value": "#2A5F9E",
+        "$description": "连续色阶 6",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              42,
+              95,
+              158
+            ],
+            "cssRgb": "rgb(42, 95, 158)",
+            "contrastOnWhite": 6.5,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-7": {
+        "$type": "color",
+        "$value": "#103C78",
+        "$description": "连续色阶 7（最深）",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              16,
+              60,
+              120
+            ],
+            "cssRgb": "rgb(16, 60, 120)",
+            "contrastOnWhite": 10.82,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-1-dark": {
+        "$type": "color",
+        "$value": "#1B2A3E",
+        "$description": "深色底连续色阶 1",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              27,
+              42,
+              62
+            ],
+            "cssRgb": "rgb(27, 42, 62)",
+            "contrastOnWhite": 14.5,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-2-dark": {
+        "$type": "color",
+        "$value": "#23405F",
+        "$description": "深色底连续色阶 2",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              35,
+              64,
+              95
+            ],
+            "cssRgb": "rgb(35, 64, 95)",
+            "contrastOnWhite": 10.65,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-3-dark": {
+        "$type": "color",
+        "$value": "#2C5A83",
+        "$description": "深色底连续色阶 3",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              44,
+              90,
+              131
+            ],
+            "cssRgb": "rgb(44, 90, 131)",
+            "contrastOnWhite": 7.24,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-4-dark": {
+        "$type": "color",
+        "$value": "#3A78A8",
+        "$description": "深色底连续色阶 4",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              58,
+              120,
+              168
+            ],
+            "cssRgb": "rgb(58, 120, 168)",
+            "contrastOnWhite": 4.73,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-5-dark": {
+        "$type": "color",
+        "$value": "#529AC9",
+        "$description": "深色底连续色阶 5",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              82,
+              154,
+              201
+            ],
+            "cssRgb": "rgb(82, 154, 201)",
+            "contrastOnWhite": 3.07,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-6-dark": {
+        "$type": "color",
+        "$value": "#7BB9DD",
+        "$description": "深色底连续色阶 6",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              123,
+              185,
+              221
+            ],
+            "cssRgb": "rgb(123, 185, 221)",
+            "contrastOnWhite": 2.13,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      },
+      "sequential-7-dark": {
+        "$type": "color",
+        "$value": "#AED6EC",
+        "$description": "深色底连续色阶 7",
+        "$extensions": {
+          "brand.colour": {
+            "rgb": [
+              174,
+              214,
+              236
+            ],
+            "cssRgb": "rgb(174, 214, 236)",
+            "contrastOnWhite": 1.54,
+            "family": "chart",
+            "issuedIn": "S6-BRAND-002"
+          }
+        }
+      }
+    }
+  }
+}

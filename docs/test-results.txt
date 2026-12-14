@@ -1,0 +1,46 @@
+# test run: 2026-12-14T13:25:26Z
+# absolute environment paths are shown as <env>/ or <repo>/
+
+$ python3 scripts/build_all.py
+tokens   : 89 colour tokens -> tokens/color.tokens.json
+matrix   : 225 cells, body 108, large-only 22, forbidden 95
+cvd      : categorical min adjacent dE00 24.8 (light), 10.2 (dark)
+figures  : 7 PNG -> out/
+chapter  : docs/color-chapter.md, docs/revision-diff.md
+sdict    : ok —  / css / ✔︎ build/css/colors.css
+[exit 0]
+
+$ python3 -m ruff check .
+All checks passed!
+[exit 0]
+
+$ python3 -m mypy
+Success: no issues found in 12 source files
+[exit 0]
+
+$ python3 -m pytest -v
+<env>/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: <repo>
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, asyncio-1.5.0, hypothesis-6.170.28, cov-7.1.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 122 items
+
+tests/test_chapter.py ....................                               [ 16%]
+tests/test_cvd.py ........                                               [ 22%]
+tests/test_deltae.py ...........................                         [ 45%]
+tests/test_images.py ............                                        [ 54%]
+tests/test_matrix.py .................                                   [ 68%]
+tests/test_palettes.py ............                                      [ 78%]
+tests/test_tokens.py ...........                                         [ 87%]
+tests/test_wcag.py ...............                                       [100%]
+
+============================= 122 passed in 1.76s ==============================
+[exit 0]
+

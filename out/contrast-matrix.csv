@@ -1,0 +1,226 @@
+text_token,text_hex,surface_token,surface_hex,contrast_ratio,verdict,note
+color.text.primary,#131A22,color.surface.canvas,#FFFFFF,17.52,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.surface.subtle,#F7F9FB,16.60,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.surface.muted,#EEF1F5,15.46,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.surface.brand-soft,#E8F0FA,15.24,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.brand.secondary-soft,#E9F5F2,15.69,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.brand.accent-soft,#FBEADF,14.96,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.functional.success-soft,#E7F4EC,15.47,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.functional.warning-soft,#FDF1DC,15.67,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.functional.error-soft,#FBE9E7,14.94,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.functional.info-soft,#E8F0FA,15.24,正文可用,满足 AA 正文 4.5:1
+color.text.primary,#131A22,color.brand.primary,#12539E,2.30,禁用,低于 3.0:1
+color.text.primary,#131A22,color.brand.secondary,#0F7B6C,3.39,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.primary,#131A22,color.brand.accent,#B34A15,3.25,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.primary,#131A22,color.surface.inverse,#131A22,1.00,禁用,低于 3.0:1
+color.text.primary,#131A22,color.surface.inverse-raised,#1E2732,1.16,禁用,低于 3.0:1
+color.text.secondary,#55616E,color.surface.canvas,#FFFFFF,6.32,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.surface.subtle,#F7F9FB,5.99,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.surface.muted,#EEF1F5,5.58,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.surface.brand-soft,#E8F0FA,5.50,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.brand.secondary-soft,#E9F5F2,5.66,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.brand.accent-soft,#FBEADF,5.40,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.functional.success-soft,#E7F4EC,5.58,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.functional.warning-soft,#FDF1DC,5.65,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.functional.error-soft,#FBE9E7,5.39,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.functional.info-soft,#E8F0FA,5.50,正文可用,满足 AA 正文 4.5:1
+color.text.secondary,#55616E,color.brand.primary,#12539E,1.20,禁用,低于 3.0:1
+color.text.secondary,#55616E,color.brand.secondary,#0F7B6C,1.22,禁用,低于 3.0:1
+color.text.secondary,#55616E,color.brand.accent,#B34A15,1.17,禁用,低于 3.0:1
+color.text.secondary,#55616E,color.surface.inverse,#131A22,2.77,禁用,低于 3.0:1
+color.text.secondary,#55616E,color.surface.inverse-raised,#1E2732,2.38,禁用,低于 3.0:1
+color.text.tertiary,#6B7684,color.surface.canvas,#FFFFFF,4.61,正文可用,满足 AA 正文 4.5:1
+color.text.tertiary,#6B7684,color.surface.subtle,#F7F9FB,4.37,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.surface.muted,#EEF1F5,4.07,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.surface.brand-soft,#E8F0FA,4.01,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.brand.secondary-soft,#E9F5F2,4.13,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.brand.accent-soft,#FBEADF,3.94,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.functional.success-soft,#E7F4EC,4.07,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.functional.warning-soft,#FDF1DC,4.13,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.functional.error-soft,#FBE9E7,3.93,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.functional.info-soft,#E8F0FA,4.01,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.brand.primary,#12539E,1.65,禁用,低于 3.0:1
+color.text.tertiary,#6B7684,color.brand.secondary,#0F7B6C,1.11,禁用,低于 3.0:1
+color.text.tertiary,#6B7684,color.brand.accent,#B34A15,1.16,禁用,低于 3.0:1
+color.text.tertiary,#6B7684,color.surface.inverse,#131A22,3.79,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.tertiary,#6B7684,color.surface.inverse-raised,#1E2732,3.26,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.disabled,#9AA5B1,color.surface.canvas,#FFFFFF,2.50,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.surface.subtle,#F7F9FB,2.37,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.surface.muted,#EEF1F5,2.20,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.surface.brand-soft,#E8F0FA,2.17,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.brand.secondary-soft,#E9F5F2,2.24,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.brand.accent-soft,#FBEADF,2.13,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.functional.success-soft,#E7F4EC,2.21,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.functional.warning-soft,#FDF1DC,2.23,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.functional.error-soft,#FBE9E7,2.13,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.functional.info-soft,#E8F0FA,2.17,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.brand.primary,#12539E,3.04,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.disabled,#9AA5B1,color.brand.secondary,#0F7B6C,2.06,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.brand.accent,#B34A15,2.14,禁用,低于 3.0:1
+color.text.disabled,#9AA5B1,color.surface.inverse,#131A22,7.00,禁用,深色表面用 inverse 系列 token，不用禁用色
+color.text.disabled,#9AA5B1,color.surface.inverse-raised,#1E2732,6.03,禁用,深色表面用 inverse 系列 token，不用禁用色
+color.text.link,#0B4C93,color.surface.canvas,#FFFFFF,8.50,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.surface.subtle,#F7F9FB,8.05,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.surface.muted,#EEF1F5,7.50,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.surface.brand-soft,#E8F0FA,7.40,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.brand.secondary-soft,#E9F5F2,7.61,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.brand.accent-soft,#FBEADF,7.26,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.functional.success-soft,#E7F4EC,7.51,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.functional.warning-soft,#FDF1DC,7.61,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.functional.error-soft,#FBE9E7,7.25,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.functional.info-soft,#E8F0FA,7.40,正文可用,满足 AA 正文 4.5:1
+color.text.link,#0B4C93,color.brand.primary,#12539E,1.11,禁用,低于 3.0:1
+color.text.link,#0B4C93,color.brand.secondary,#0F7B6C,1.64,禁用,低于 3.0:1
+color.text.link,#0B4C93,color.brand.accent,#B34A15,1.58,禁用,低于 3.0:1
+color.text.link,#0B4C93,color.surface.inverse,#131A22,2.06,禁用,低于 3.0:1
+color.text.link,#0B4C93,color.surface.inverse-raised,#1E2732,1.77,禁用,低于 3.0:1
+color.text.link-visited,#5B3A8E,color.surface.canvas,#FFFFFF,8.60,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.surface.subtle,#F7F9FB,8.15,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.surface.muted,#EEF1F5,7.59,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.surface.brand-soft,#E8F0FA,7.48,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.brand.secondary-soft,#E9F5F2,7.70,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.brand.accent-soft,#FBEADF,7.34,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.functional.success-soft,#E7F4EC,7.60,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.functional.warning-soft,#FDF1DC,7.69,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.functional.error-soft,#FBE9E7,7.33,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.functional.info-soft,#E8F0FA,7.48,正文可用,满足 AA 正文 4.5:1
+color.text.link-visited,#5B3A8E,color.brand.primary,#12539E,1.12,禁用,低于 3.0:1
+color.text.link-visited,#5B3A8E,color.brand.secondary,#0F7B6C,1.66,禁用,低于 3.0:1
+color.text.link-visited,#5B3A8E,color.brand.accent,#B34A15,1.60,禁用,低于 3.0:1
+color.text.link-visited,#5B3A8E,color.surface.inverse,#131A22,2.03,禁用,低于 3.0:1
+color.text.link-visited,#5B3A8E,color.surface.inverse-raised,#1E2732,1.75,禁用,低于 3.0:1
+color.functional.success,#157347,color.surface.canvas,#FFFFFF,5.87,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.surface.subtle,#F7F9FB,5.56,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.surface.muted,#EEF1F5,5.18,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.surface.brand-soft,#E8F0FA,5.11,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.brand.secondary-soft,#E9F5F2,5.26,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.brand.accent-soft,#FBEADF,5.01,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.functional.success-soft,#E7F4EC,5.18,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.functional.warning-soft,#FDF1DC,5.25,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.functional.error-soft,#FBE9E7,5.00,禁用,成功文案不得放在错误底色上（状态误读）
+color.functional.success,#157347,color.functional.info-soft,#E8F0FA,5.11,正文可用,满足 AA 正文 4.5:1
+color.functional.success,#157347,color.brand.primary,#12539E,1.29,禁用,低于 3.0:1
+color.functional.success,#157347,color.brand.secondary,#0F7B6C,1.13,禁用,低于 3.0:1
+color.functional.success,#157347,color.brand.accent,#B34A15,1.09,禁用,低于 3.0:1
+color.functional.success,#157347,color.surface.inverse,#131A22,2.98,禁用,低于 3.0:1
+color.functional.success,#157347,color.surface.inverse-raised,#1E2732,2.56,禁用,低于 3.0:1
+color.functional.warning,#8A5300,color.surface.canvas,#FFFFFF,6.32,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.surface.subtle,#F7F9FB,5.99,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.surface.muted,#EEF1F5,5.58,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.surface.brand-soft,#E8F0FA,5.50,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.brand.secondary-soft,#E9F5F2,5.66,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.brand.accent-soft,#FBEADF,5.40,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.functional.success-soft,#E7F4EC,5.59,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.functional.warning-soft,#FDF1DC,5.66,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.functional.error-soft,#FBE9E7,5.39,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.functional.info-soft,#E8F0FA,5.50,正文可用,满足 AA 正文 4.5:1
+color.functional.warning,#8A5300,color.brand.primary,#12539E,1.20,禁用,低于 3.0:1
+color.functional.warning,#8A5300,color.brand.secondary,#0F7B6C,1.22,禁用,低于 3.0:1
+color.functional.warning,#8A5300,color.brand.accent,#B34A15,1.17,禁用,低于 3.0:1
+color.functional.warning,#8A5300,color.surface.inverse,#131A22,2.76,禁用,低于 3.0:1
+color.functional.warning,#8A5300,color.surface.inverse-raised,#1E2732,2.38,禁用,低于 3.0:1
+color.functional.error,#B3261E,color.surface.canvas,#FFFFFF,6.53,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.surface.subtle,#F7F9FB,6.19,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.surface.muted,#EEF1F5,5.76,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.surface.brand-soft,#E8F0FA,5.68,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.brand.secondary-soft,#E9F5F2,5.85,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.brand.accent-soft,#FBEADF,5.58,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.functional.success-soft,#E7F4EC,5.77,禁用,错误文案不得放在成功底色上（状态误读）
+color.functional.error,#B3261E,color.functional.warning-soft,#FDF1DC,5.84,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.functional.error-soft,#FBE9E7,5.57,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.functional.info-soft,#E8F0FA,5.68,正文可用,满足 AA 正文 4.5:1
+color.functional.error,#B3261E,color.brand.primary,#12539E,1.16,禁用,低于 3.0:1
+color.functional.error,#B3261E,color.brand.secondary,#0F7B6C,1.26,禁用,低于 3.0:1
+color.functional.error,#B3261E,color.brand.accent,#B34A15,1.21,禁用,低于 3.0:1
+color.functional.error,#B3261E,color.surface.inverse,#131A22,2.68,禁用,低于 3.0:1
+color.functional.error,#B3261E,color.surface.inverse-raised,#1E2732,2.30,禁用,低于 3.0:1
+color.functional.info,#12539E,color.surface.canvas,#FFFFFF,7.61,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.surface.subtle,#F7F9FB,7.21,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.surface.muted,#EEF1F5,6.72,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.surface.brand-soft,#E8F0FA,6.62,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.brand.secondary-soft,#E9F5F2,6.82,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.brand.accent-soft,#FBEADF,6.50,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.functional.success-soft,#E7F4EC,6.72,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.functional.warning-soft,#FDF1DC,6.81,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.functional.error-soft,#FBE9E7,6.49,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.functional.info-soft,#E8F0FA,6.62,正文可用,满足 AA 正文 4.5:1
+color.functional.info,#12539E,color.brand.primary,#12539E,1.00,禁用,低于 3.0:1
+color.functional.info,#12539E,color.brand.secondary,#0F7B6C,1.47,禁用,低于 3.0:1
+color.functional.info,#12539E,color.brand.accent,#B34A15,1.41,禁用,低于 3.0:1
+color.functional.info,#12539E,color.surface.inverse,#131A22,2.30,禁用,低于 3.0:1
+color.functional.info,#12539E,color.surface.inverse-raised,#1E2732,1.98,禁用,低于 3.0:1
+color.brand.secondary,#0F7B6C,color.surface.canvas,#FFFFFF,5.15,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.surface.subtle,#F7F9FB,4.88,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.surface.muted,#EEF1F5,4.55,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.surface.brand-soft,#E8F0FA,4.49,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.secondary,#0F7B6C,color.brand.secondary-soft,#E9F5F2,4.62,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.brand.accent-soft,#FBEADF,4.40,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.secondary,#0F7B6C,color.functional.success-soft,#E7F4EC,4.55,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.functional.warning-soft,#FDF1DC,4.61,正文可用,满足 AA 正文 4.5:1
+color.brand.secondary,#0F7B6C,color.functional.error-soft,#FBE9E7,4.40,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.secondary,#0F7B6C,color.functional.info-soft,#E8F0FA,4.49,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.secondary,#0F7B6C,color.brand.primary,#12539E,1.47,禁用,低于 3.0:1
+color.brand.secondary,#0F7B6C,color.brand.secondary,#0F7B6C,1.00,禁用,低于 3.0:1
+color.brand.secondary,#0F7B6C,color.brand.accent,#B34A15,1.04,禁用,低于 3.0:1
+color.brand.secondary,#0F7B6C,color.surface.inverse,#131A22,3.39,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.secondary,#0F7B6C,color.surface.inverse-raised,#1E2732,2.92,禁用,低于 3.0:1
+color.brand.accent,#B34A15,color.surface.canvas,#FFFFFF,5.37,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.surface.subtle,#F7F9FB,5.09,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.surface.muted,#EEF1F5,4.74,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.surface.brand-soft,#E8F0FA,4.67,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.brand.secondary-soft,#E9F5F2,4.81,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.brand.accent-soft,#FBEADF,4.59,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.functional.success-soft,#E7F4EC,4.74,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.functional.warning-soft,#FDF1DC,4.80,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.functional.error-soft,#FBE9E7,4.58,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.functional.info-soft,#E8F0FA,4.67,正文可用,满足 AA 正文 4.5:1
+color.brand.accent,#B34A15,color.brand.primary,#12539E,1.41,禁用,低于 3.0:1
+color.brand.accent,#B34A15,color.brand.secondary,#0F7B6C,1.04,禁用,低于 3.0:1
+color.brand.accent,#B34A15,color.brand.accent,#B34A15,1.00,禁用,低于 3.0:1
+color.brand.accent,#B34A15,color.surface.inverse,#131A22,3.25,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.brand.accent,#B34A15,color.surface.inverse-raised,#1E2732,2.80,禁用,低于 3.0:1
+color.text.on-brand,#FFFFFF,color.surface.canvas,#FFFFFF,1.00,禁用,白字仅用于品牌色与深色表面
+color.text.on-brand,#FFFFFF,color.surface.subtle,#F7F9FB,1.05,禁用,低于 3.0:1
+color.text.on-brand,#FFFFFF,color.surface.muted,#EEF1F5,1.13,禁用,低于 3.0:1
+color.text.on-brand,#FFFFFF,color.surface.brand-soft,#E8F0FA,1.14,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.brand.secondary-soft,#E9F5F2,1.11,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.brand.accent-soft,#FBEADF,1.17,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.functional.success-soft,#E7F4EC,1.13,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.functional.warning-soft,#FDF1DC,1.11,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.functional.error-soft,#FBE9E7,1.17,禁用,白字不得用于浅底
+color.text.on-brand,#FFFFFF,color.functional.info-soft,#E8F0FA,1.14,禁用,低于 3.0:1
+color.text.on-brand,#FFFFFF,color.brand.primary,#12539E,7.61,正文可用,满足 AA 正文 4.5:1
+color.text.on-brand,#FFFFFF,color.brand.secondary,#0F7B6C,5.15,正文可用,满足 AA 正文 4.5:1
+color.text.on-brand,#FFFFFF,color.brand.accent,#B34A15,5.37,正文可用,满足 AA 正文 4.5:1
+color.text.on-brand,#FFFFFF,color.surface.inverse,#131A22,17.52,正文可用,满足 AA 正文 4.5:1
+color.text.on-brand,#FFFFFF,color.surface.inverse-raised,#1E2732,15.09,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-primary,#F7F9FB,color.surface.canvas,#FFFFFF,1.05,禁用,反白文字仅用于深色表面
+color.text.inverse-primary,#F7F9FB,color.surface.subtle,#F7F9FB,1.00,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.surface.muted,#EEF1F5,1.07,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.surface.brand-soft,#E8F0FA,1.08,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.brand.secondary-soft,#E9F5F2,1.05,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.brand.accent-soft,#FBEADF,1.10,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.functional.success-soft,#E7F4EC,1.07,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.functional.warning-soft,#FDF1DC,1.05,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.functional.error-soft,#FBE9E7,1.11,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.functional.info-soft,#E8F0FA,1.08,禁用,低于 3.0:1
+color.text.inverse-primary,#F7F9FB,color.brand.primary,#12539E,7.21,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-primary,#F7F9FB,color.brand.secondary,#0F7B6C,4.88,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-primary,#F7F9FB,color.brand.accent,#B34A15,5.09,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-primary,#F7F9FB,color.surface.inverse,#131A22,16.60,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-primary,#F7F9FB,color.surface.inverse-raised,#1E2732,14.30,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-secondary,#C2CBD5,color.surface.canvas,#FFFFFF,1.64,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.surface.subtle,#F7F9FB,1.55,禁用,反白文字仅用于深色表面
+color.text.inverse-secondary,#C2CBD5,color.surface.muted,#EEF1F5,1.44,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.surface.brand-soft,#E8F0FA,1.42,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.brand.secondary-soft,#E9F5F2,1.46,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.brand.accent-soft,#FBEADF,1.40,禁用,反白文字仅用于深色表面
+color.text.inverse-secondary,#C2CBD5,color.functional.success-soft,#E7F4EC,1.44,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.functional.warning-soft,#FDF1DC,1.46,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.functional.error-soft,#FBE9E7,1.39,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.functional.info-soft,#E8F0FA,1.42,禁用,低于 3.0:1
+color.text.inverse-secondary,#C2CBD5,color.brand.primary,#12539E,4.64,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-secondary,#C2CBD5,color.brand.secondary,#0F7B6C,3.14,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.inverse-secondary,#C2CBD5,color.brand.accent,#B34A15,3.27,仅大字与图标,满足 AA 大字与图标 3.0:1，仅限大字与图标
+color.text.inverse-secondary,#C2CBD5,color.surface.inverse,#131A22,10.67,正文可用,满足 AA 正文 4.5:1
+color.text.inverse-secondary,#C2CBD5,color.surface.inverse-raised,#1E2732,9.19,正文可用,满足 AA 正文 4.5:1

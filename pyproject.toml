@@ -1,0 +1,30 @@
+[project]
+name = "brand-color-chapter"
+version = "1.0.0"
+description = "S6-BRAND-002 colour chapter revision: tokens, WCAG matrices, CVD-checked palettes"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RET", "PTH"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "."
+explicit_package_bases = true
+warn_unused_ignores = false
+disallow_untyped_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+files = ["colorlab", "brand", "scripts"]
+# The test files use pytest fixtures without annotations; they are executed
+# (not type-checked) so the suite stays readable. Source packages are strict.
+

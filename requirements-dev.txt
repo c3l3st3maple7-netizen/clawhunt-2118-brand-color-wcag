@@ -1,0 +1,5 @@
+# Exact versions used by the gate on 2026-12-14 (see docs/test-results.txt).
+pytest==9.2.0
+ruff==0.17.6
+mypy==2.4.1
+pillow==13.0.0
