@@ -1,11 +1,11 @@
-# test run: 2026-12-14T13:25:26Z
+# test run: 2026-12-14T13:30:35Z
 # absolute environment paths are shown as <env>/ or <repo>/
 
 $ python3 scripts/build_all.py
 tokens   : 89 colour tokens -> tokens/color.tokens.json
 matrix   : 225 cells, body 108, large-only 22, forbidden 95
 cvd      : categorical min adjacent dE00 24.8 (light), 10.2 (dark)
-figures  : 7 PNG -> out/
+figures  : 7 PNG + brand-color-spec.svg -> out/
 chapter  : docs/color-chapter.md, docs/revision-diff.md
 sdict    : ok —  / css / ✔︎ build/css/colors.css
 [exit 0]
@@ -15,7 +15,7 @@ All checks passed!
 [exit 0]
 
 $ python3 -m mypy
-Success: no issues found in 12 source files
+Success: no issues found in 14 source files
 [exit 0]
 
 $ python3 -m pytest -v
@@ -30,17 +30,18 @@ configfile: pyproject.toml
 testpaths: tests
 plugins: anyio-4.16.0, asyncio-1.5.0, hypothesis-6.170.28, cov-7.1.0
 asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-collected 122 items
+collected 127 items
 
-tests/test_chapter.py ....................                               [ 16%]
+tests/test_chapter.py ....................                               [ 15%]
 tests/test_cvd.py ........                                               [ 22%]
-tests/test_deltae.py ...........................                         [ 45%]
-tests/test_images.py ............                                        [ 54%]
-tests/test_matrix.py .................                                   [ 68%]
-tests/test_palettes.py ............                                      [ 78%]
-tests/test_tokens.py ...........                                         [ 87%]
+tests/test_deltae.py ...........................                         [ 43%]
+tests/test_figma_spec.py .....                                           [ 47%]
+tests/test_images.py ............                                        [ 56%]
+tests/test_matrix.py .................                                   [ 70%]
+tests/test_palettes.py ............                                      [ 79%]
+tests/test_tokens.py ...........                                         [ 88%]
 tests/test_wcag.py ...............                                       [100%]
 
-============================= 122 passed in 1.76s ==============================
+============================= 127 passed in 1.73s ==============================
 [exit 0]
 

@@ -50,5 +50,6 @@ jobs:
             docs/revision-diff.md
             out/*.csv
             out/*.png
+            out/*.svg
             build/css/colors.css
           if-no-files-found: error

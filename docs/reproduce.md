@@ -22,11 +22,11 @@ sh scripts/test.sh
 状态，失败也会退出 0；现在改为临时文件 + 状态汇总，CI 不会再假绿）：
 
 1. `python3 scripts/build_all.py` — 重建 token JSON（89 个）、两份对比度 CSV（225 格）、
-   `cvd-checks.csv`、7 张 PNG、`docs/color-chapter.md`、`docs/revision-diff.md`，
+   `cvd-checks.csv`、7 张 PNG 与 `out/brand-color-spec.svg`、`docs/color-chapter.md`、`docs/revision-diff.md`，
    并调用 Style Dictionary 产出 `build/css/colors.css`（89 条 `--color-*`，`--color-color-*` 为 0）。
 2. `python3 -m ruff check .` — 0。
 3. `python3 -m mypy` — 0（`colorlab`、`brand`、`scripts` 全部强制类型注解）。
-4. `python3 -m pytest -v` — 122 passed.
+4. `python3 -m pytest -v` — 127 passed.
 
 结果写入 `docs/test-results.txt`，其中机器相关的绝对路径统一标成 `<env>/`、`<repo>/`。
 
@@ -40,7 +40,7 @@ figures  : 7 PNG -> out/
 chapter  : docs/color-chapter.md, docs/revision-diff.md
 sdict    : ok —  / css / ✔︎ build/css/colors.css
 ...
-122 passed
+127 passed
 ```
 
 ## 4. 单独复核某个数字

@@ -6,13 +6,13 @@
 - `tokens/color.tokens.json` — 89 个颜色 token，DTCG 格式，Style Dictionary v4 可直接构建
 - `docs/color-chapter.md` — 修订后的色彩章节（含 225 格对比度矩阵、深色底规则、12 色分类色板与连续色阶）
 - `docs/revision-diff.md` — 修订前后对照表（每项对应偏差记录编号与受影响页面）
-- `out/` — 对比度矩阵 CSV、色盲相邻色差 CSV、7 张 PNG
+- `out/` — 对比度矩阵 CSV、色盲相邻色差 CSV、7 张 PNG、`brand-color-spec.svg`（Figma 可直接导入的规范页）
 
 ## 快速开始
 
 ```sh
 python3 scripts/build_all.py      # 生成 token JSON、CSV、7 张图、章节与对照表（含 Style Dictionary 构建）
-sh scripts/test.sh                # build → ruff → mypy → pytest（122 条），结果写入 docs/test-results.txt
+sh scripts/test.sh                # build → ruff → mypy → pytest（127 条），结果写入 docs/test-results.txt
 ```
 
 依赖：Python 3.11+、Pillow、node 20+（Style Dictionary v4）与一套中文字体（Debian/Ubuntu：`fonts-noto-cjk`）。
@@ -28,6 +28,7 @@ sh scripts/test.sh                # build → ruff → mypy → pytest（122 条
 | 红绿色盲模拟截图，相邻色可区分 | `out/fig-categorical-cvd.png`、`out/cvd-checks.csv` | 12 色板相邻 ΔE00 最小 24.8（浅底）/ 10.2（深底），阈值 10；另有「前 8 / 前 6 色任意两色」保证 |
 | 对照表每项修改都有偏差记录编号 | `docs/revision-diff.md`、章节 §8 | 17 项修改，覆盖 16 条偏差记录 |
 | 深色背景用色规则 | 章节 §6、`out/fig-dark-surface.png` | 深底正文 16.60:1、补充文字 10.67:1 |
+| Figma 规范页 | `out/brand-color-spec.svg`（每 token 一个具名图层，Figma 可直接导入） | 89 个 token 图层 + 8 组关键对比对；`.fig` 未提供（无 Figma 账号，见限制 2） |
 
 ## 判定口径（写进规范，也用测试锁住）
 
@@ -54,7 +55,7 @@ colorlab/chapter.py    章节与对照表的生成器
 colorlab/images.py     7 张图（Pillow 绘制，CJK 字体缺失时直接报错）
 scripts/build_all.py   一键重建全部产物
 scripts/test.sh        build → ruff → mypy → pytest（失败即非 0 退出）
-tests/                 122 条测试
+tests/                 127 条测试
 docs/reproduce.md      干净环境下的复现步骤与预期输出
 ```
 
@@ -63,7 +64,8 @@ docs/reproduce.md      干净环境下的复现步骤与预期输出
 1. **S6-BRAND-001 偏差清单未交付**：`BRAND6-DEV-CLR-001…016` 是按偏差描述整理的 mock 记录，
    集中在 `brand/revisions.py`；拿到正式清单后只改这一处即可让表 1.1 与表 8 重新对齐。
    对照表里 ΔE00 一行的「修订前 6.8」也来自这份 mock 记录，不是本次实测。
-2. **Figma 规范页**未在 PoC 内制作：颜色值以 token JSON 为唯一来源，正式交付时按同一份 token 建 Figma 样式。
+2. **Figma `.fig` 未提供**：`out/brand-color-spec.svg` 是可导入 Figma 的规范页源文件（每 token 一个可编辑图层），
+   但本环境没有 Figma 账号，无法直接建文件并导出 `.fig`；客户导入 SVG 后按品牌库结构整理即可。
 3. 章节中的图片是 Pillow 按 token 绘制的示意图（含色盲模拟截图），不是 Figma 导出图；正式交付会替换为 Figma 导出图。
 4. 数据可视化只保证「相邻」与「前 8 / 前 6 色任意两色」在红绿色盲下可分辨；12 色做不到任意两色都远（实测最小 2.4），
    章节用分档规则与直接标注来处理，而不是声称已经解决。

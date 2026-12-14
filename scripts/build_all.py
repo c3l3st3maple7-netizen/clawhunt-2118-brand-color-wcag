@@ -27,6 +27,7 @@ from colorlab.cvd import simulate_hex  # noqa: E402
 from colorlab.images import render_all  # noqa: E402
 from colorlab.matrix import build_matrix, summary, to_csv, to_matrix_csv  # noqa: E402
 from colorlab.tokens import dump  # noqa: E402
+from scripts.build_figma_spec import build_svg  # noqa: E402
 
 OUT = ROOT / "out"
 DOCS = ROOT / "docs"
@@ -155,6 +156,8 @@ def main() -> int:
 
     figures = render_all(str(OUT), cells)
 
+    (OUT / "brand-color-spec.svg").write_text(build_svg(), encoding="utf-8")
+
     (DOCS / "color-chapter.md").write_text(build_chapter(cells, cat_checks, seq_checks), encoding="utf-8")
     (DOCS / "revision-diff.md").write_text(build_revision_diff(cat_checks[0].worst), encoding="utf-8")
 
@@ -162,7 +165,7 @@ def main() -> int:
     print(f"matrix   : {stats['total']} cells, body {stats['body']}, large-only {stats['large_only']}, forbidden {stats['forbidden']}")
     print(f"cvd      : categorical min adjacent dE00 "
           f"{cat_checks[0].worst:.1f} (light), {cat_checks[1].worst:.1f} (dark)")
-    print(f"figures  : {len(figures)} PNG -> out/")
+    print(f"figures  : {len(figures)} PNG + brand-color-spec.svg -> out/")
     print("chapter  : docs/color-chapter.md, docs/revision-diff.md")
 
     if not args.skip_sd:
